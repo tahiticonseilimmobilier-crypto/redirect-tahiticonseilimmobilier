@@ -2,293 +2,1043 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/location/hang-societesars-docks-locaux-bureaux-commerces",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/location/hangars-docks-locaux-bureaux-commerces-societes",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/vente/hangars-docks-locaux-bureaux-commerces-societes",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/vente/hang-societesars-docks-locaux-bureaux-commerces",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/bien/:slug(.*vefa.*)",
+      "destination": "https://fare360.pro/metiers/promoteurs",
+      "permanent": true
+    },
+    {
       "source": "/actualites/vendre-indivision-tahiti",
-      "destination": "https://www.olivierimmopolynesie.com/blog/vendre-indivision-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/actualites/sci-polynesie-francaise-guide-complet",
-      "destination": "https://www.olivierimmopolynesie.com/blog/sci-polynesie-francaise-guide-complet",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/actualites/airbnb-tahiti-reglementation-meubles-tourisme",
-      "destination": "https://www.olivierimmopolynesie.com/blog/airbnb-tahiti-reglementation-meubles-tourisme",
+      "destination": "https://fare360.pro/metiers/location-vacances",
       "permanent": true
     },
     {
       "source": "/actualites/ppr-tahiti-plan-prevention-risques",
-      "destination": "https://www.olivierimmopolynesie.com/blog/ppr-tahiti-plan-prevention-risques",
+      "destination": "https://fare360.pro/metiers/construction",
       "permanent": true
     },
     {
       "source": "/actualites/construire-sa-maison-tahiti-guide-complet",
-      "destination": "https://www.olivierimmopolynesie.com/blog/construire-sa-maison-tahiti-guide-complet",
+      "destination": "https://fare360.pro/metiers/construction",
       "permanent": true
     },
     {
       "source": "/actualites/financer-achat-immobilier-tahiti-guide-2026",
-      "destination": "https://www.olivierimmopolynesie.com/blog/financer-achat-immobilier-tahiti-guide-2026",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/actualites/acheter-tahiti-depuis-metropole",
-      "destination": "https://www.olivierimmopolynesie.com/blog/acheter-polynesie-metropole",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/actualites/frais-notaire-tahiti-guide-complet",
-      "destination": "https://www.olivierimmopolynesie.com/blog/frais-notaire-polynesie-francaise",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/actualites/vendre-son-bien-immobilier-tahiti-guide-complet",
-      "destination": "https://www.olivierimmopolynesie.com/blog/comment-vendre-bien-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/actualites/le-marche-immobilier-tahiti-en-2026",
-      "destination": "https://www.olivierimmopolynesie.com/blog/marche-immobilier-tahiti-2026",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/actualites/prix-au-m2-par-commune-tahiti-en-2026",
-      "destination": "https://www.olivierimmopolynesie.com/blog/prix-terrain-tahiti-2026",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/actualites/gestion-locative-tahiti-confier-son-bien",
-      "destination": "https://www.olivierimmopolynesie.com/gestion-locative-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/actualites/louer-tahiti-guide-complet-2026",
-      "destination": "https://www.olivierimmopolynesie.com/blog/louer-tahiti-guide-complet",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/actualites/estimer-terrain-tahiti",
-      "destination": "https://www.olivierimmopolynesie.com/blog/estimer-terrain-tahiti",
+      "destination": "https://fare360.pro/metiers/construction",
       "permanent": true
     },
     {
       "source": "/actualites/estimer-maison-tahiti",
-      "destination": "https://www.olivierimmopolynesie.com/blog/estimer-maison-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/actualites/estimer-appartement-tahiti",
-      "destination": "https://www.olivierimmopolynesie.com/blog/estimer-appartement-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/actualites/estimation-immobiliere-tahiti-evaluez-votre-bien-avec-precision-grace-cabinet-levy",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/actualites/frais-notaire-achat-immobilier-tahiti-guide-complet-2026",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/actualites/financer-achat-immobilier-tahiti-guide-complet-2026",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/actualites/le-marche-immobilier-tahiti-en-2025",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/actualites/la-gestion-locative-optimisez-votre-investissement",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/actualites/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/blog",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/actualites",
-      "destination": "https://www.olivierimmopolynesie.com/blog",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/location-tahiti-en-polynesie",
-      "destination": "https://www.olivierimmopolynesie.com/louer",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/location/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/louer",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/locatif",
-      "destination": "https://www.olivierimmopolynesie.com/louer",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/achatvente-tahiti-en-polynesie",
-      "destination": "https://www.olivierimmopolynesie.com/acheter",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/achat-vente-tahiti-et-en-polynesie",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/vente/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/acheter",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/immeubles",
-      "destination": "https://www.olivierimmopolynesie.com/acheter",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/achat-en-programme-neuf-tahiti-et-en-polynesie",
-      "destination": "https://www.olivierimmopolynesie.com/acheter",
+      "destination": "https://fare360.pro/metiers/promoteurs",
       "permanent": true
     },
     {
       "source": "/acheter-(.*)",
-      "destination": "https://www.olivierimmopolynesie.com/acheter",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/vendre-(.*)",
-      "destination": "https://www.olivierimmopolynesie.com/vendre",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/louer-(.*)",
-      "destination": "https://www.olivierimmopolynesie.com/louer",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/estimation-(.*)",
-      "destination": "https://www.olivierimmopolynesie.com/estimation-immobiliere-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/commune/:slug",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/commune/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/biens",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/recherche-avancee",
-      "destination": "https://www.olivierimmopolynesie.com/biens",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/recherche/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/biens",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/recherche",
-      "destination": "https://www.olivierimmopolynesie.com/biens",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/bien/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/biens",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/le-cabinet/gestion",
-      "destination": "https://www.olivierimmopolynesie.com/gestion-locative-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/le-cabinet/contact",
-      "destination": "https://www.olivierimmopolynesie.com/contact",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/le-cabinet",
-      "destination": "https://www.olivierimmopolynesie.com/a-propos",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/estimation",
-      "destination": "https://www.olivierimmopolynesie.com/estimation-immobiliere-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/expert-immobilier-tahiti",
-      "destination": "https://www.olivierimmopolynesie.com/a-propos",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/pourquoi-nous-faire-confiance",
-      "destination": "https://www.olivierimmopolynesie.com/a-propos",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/garanties-et-engagements",
-      "destination": "https://www.olivierimmopolynesie.com/a-propos",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/conditions-generales-dutilisation",
-      "destination": "https://www.olivierimmopolynesie.com/conditions-generales",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/confidentialite",
-      "destination": "https://www.olivierimmopolynesie.com/politique-de-confidentialite",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/mentions-legales",
-      "destination": "https://www.olivierimmopolynesie.com/mentions-legales",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/olivier-blaise",
-      "destination": "https://www.olivierimmopolynesie.com/a-propos",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/user/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/user",
-      "destination": "https://www.olivierimmopolynesie.com/",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/type-bien/appartements",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/type-bien/maisons-villas",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/type-bien/maison-villas",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/type-bien/terrains",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/type-bien/immeubles",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/type-bien/iles",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/type-bien/hangars-docks-locaux-bureaux-commerces-societes",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/type-bien/entrepots-locaux-bureaux-et-commerces",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/type-bien/hang-societesars-docks-locaux-bureaux-commerces",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/type-bien/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/zone/tahiti",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/zone/moorea",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/zone/bora-bora",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/zone/raiatea",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/zone/huahine",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/zone/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/arue",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/faaa",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/mahina",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/paea",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/papara",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/papeete",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/papenoo",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/pirae",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/punaauia",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/mataiea",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/taravao",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/tiarei",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/faaone",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/moorea",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/bora-bora",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/raiatea",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/huahine",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/commune/tahiti",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/communes/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/caracteristique/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/produit/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/node/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/node",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/taxonomy/term/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/luxury-estate/:path*",
+      "destination": "https://fare360.pro/en/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/luxury-estate",
+      "destination": "https://fare360.pro/en/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/proprietes",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/proprietes-exclusives",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/biens-en-polynesie-francaise",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/tous-les-appartements",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/toutes-les-villas",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/dernieres-acquisition",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/immobilier-de-luxe-en-polynesie",
+      "destination": "https://fare360.pro/en/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/mmobilier-de-luxe-en-polynesie",
+      "destination": "https://fare360.pro/en/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/immobilier-iles-polynesie",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/filter/tips",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/hotel",
+      "destination": "https://fare360.pro/metiers/hotellerie",
+      "permanent": true
+    },
+    {
+      "source": "/commerces",
+      "destination": "https://fare360.pro/metiers/commerces",
+      "permanent": true
+    },
+    {
+      "source": "/en-vente",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/maisons-neuves",
+      "destination": "https://fare360.pro/metiers/promoteurs",
+      "permanent": true
+    },
+    {
+      "source": "/achat-immobilier",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/recherche-location-maison-appartement-tahiti-moorea",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/programme-neuf/:path*",
+      "destination": "https://fare360.pro/metiers/promoteurs",
+      "permanent": true
+    },
+    {
+      "source": "/programme-neuf",
+      "destination": "https://fare360.pro/metiers/promoteurs",
+      "permanent": true
+    },
+    {
+      "source": "/programme-neuf-vefa-tahiti",
+      "destination": "https://fare360.pro/metiers/promoteurs",
+      "permanent": true
+    },
+    {
+      "source": "/actualites-du-cabinet-levy",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/tag/:path*",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/tag",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/guide-et-conseils-immobiliers",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/conseils-juridiques-fiscalite",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/lexique-immobilier",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/vivre-a-tahiti",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/vie-locale-quartiers",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/comment-ceder-des-parts-de-sarl",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/comment-est-calcule-limpot-sur-la-plus-value-immobiliere",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/tout-savoir-sur-le-bail-commercial",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/home-staging-vendre-son-logement",
+      "destination": "https://fare360.pro/metiers/amenagement",
+      "permanent": true
+    },
+    {
+      "source": "/les-acteurs-intervenant-dans-un-acte-dachat-immobilier",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/laide-a-linvestissement-des-menages-va-etre-elargie-pour-lannee-2021",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/financement-credit-immobilier-tahiti",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/investissement-locatif-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/investir-a-tahiti-bora-bora",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/projets-renovation",
+      "destination": "https://fare360.pro/metiers/amenagement",
+      "permanent": true
+    },
+    {
+      "source": "/presse",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/quest-ce-que-lalerte-email-immobiliere-tahiti-moorea-polynesie-francaise",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/estimations-marche-immobilier",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/estimation-de-votre-bien-immobilier-pour-preparer-la-mise-en-vente",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/estimations-immobilieres-realisees-par-un-expert-de-votre-quartier-a-tahiti-moorea-en-polynesie-francaise",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/le-cabinet/estimation",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/vendre-bien-tahiti-polynesie-francaise",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/vous-vendez-votre-maison-a-tahiti-confiez-nous-cette-mission",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/vous-vendez-votre-terrain-a-tahiti-confiez-nous-cette-mission",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/location-gestion-locative",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/votre-gestion-locative-au-meilleur-prix",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/gestion-locative-louez-votre-logement-en-un-eclair-en-toute-securite",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/agent/:path*",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/agent",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/agence/:path*",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/auteur/:path*",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/christiane-pea",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/julien-kohumoetini",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/yasmina-moux",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/teiva-brothers",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/sebastien-maradan",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/maitua-kautai",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/tehotu-levy",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/recrutement",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/jobs",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/recrutement-(.*)",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/conseiller-immobilier-h-f-(.*)",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/recherche-conseiller-en-immobilier-h-f-a-raiatea",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/alerte-email",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/inscription",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/user/login",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/user/register",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/user/password",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/cabinet-levy-sur-john-taylor-immobilier-international",
+      "destination": "https://fare360.pro/en/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/bienvenue",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap-html",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/cgi-sys/:path*",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/international/:path*",
+      "destination": "https://fare360.pro/en/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/international",
+      "destination": "https://fare360.pro/en/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/nouvelle-caledonie(.*)",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/thailande(.*)",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/urgent-recherche-appartement-a-louer-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/urgent-recherche-maison-a-louer-tahiti",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/page/:path*",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/contactez-nous",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/index.php/actualites/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/blog",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/index.php/actualites",
-      "destination": "https://www.olivierimmopolynesie.com/blog",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/index.php/bien/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/biens",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/commune/:slug",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/index.php/commune/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/biens",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/type-bien/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/zone/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/location/:path*",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/location-tahiti-en-polynesie",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/vente/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/achatvente-tahiti-en-polynesie",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/achat-en-programme-neuf-tahiti-et-en-polynesie",
+      "destination": "https://fare360.pro/metiers/promoteurs",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/recherche(.*)",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/taxonomy/:path*",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/estimation",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/le-cabinet/gestion",
+      "destination": "https://fare360.pro/metiers/proprietaires",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/user/:path*",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/index.php/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/index.php",
-      "destination": "https://www.olivierimmopolynesie.com/",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/sites/default/files/:path*",
-      "destination": "https://www.olivierimmopolynesie.com/",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     },
     {
       "source": "/acheter",
-      "destination": "https://www.olivierimmopolynesie.com/acheter",
+      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
     {
       "source": "/vendre",
-      "destination": "https://www.olivierimmopolynesie.com/vendre",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/louer",
-      "destination": "https://www.olivierimmopolynesie.com/louer",
+      "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
     },
     {
       "source": "/((?!sitemap\\.xml$|robots\\.txt$).*)",
-      "destination": "https://www.olivierimmopolynesie.com/",
+      "destination": "https://fare360.pro/metiers/immobilier",
       "permanent": true
     }
   ]
