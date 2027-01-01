@@ -27,6 +27,91 @@
       "permanent": true
     },
     {
+      "source": "/type-bien/immeubles",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/immeubles",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/vente/immeubles",
+      "destination": "https://fare360.pro/metiers/immobilier",
+      "permanent": true
+    },
+    {
+      "source": "/comment-ceder-des-parts-de-sarl",
+      "destination": "https://fare360.pro/metiers/commerces",
+      "permanent": true
+    },
+    {
+      "source": "/tout-savoir-sur-le-bail-commercial",
+      "destination": "https://fare360.pro/metiers/commerces",
+      "permanent": true
+    },
+    {
+      "source": "/bien/:slug(.*(?:hotel|pension).*)",
+      "destination": "https://fare360.pro/metiers/hotellerie",
+      "permanent": true
+    },
+    {
+      "source": "/bien/:slug(.*(?:gite|camping).*)",
+      "destination": "https://fare360.pro/metiers/campings-gites",
+      "permanent": true
+    },
+    {
+      "source": "/bien/:slug(.*(?:restaurant|snack|roulotte|pizzeria).*)",
+      "destination": "https://fare360.pro/metiers/restauration",
+      "permanent": true
+    },
+    {
+      "source": "/bien/:slug(.*(?:bureau|coworking).*)",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/bien/:slug(.*(?:commerce|commercial|boutique|magasin|local-|locaux).*)",
+      "destination": "https://fare360.pro/metiers/commerces",
+      "permanent": true
+    },
+    {
+      "source": "/bien/:slug(.*(?:hangar|dock|entrepot|atelier|industriel).*)",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/bien/:slug(.*(?:hotel|pension).*)",
+      "destination": "https://fare360.pro/metiers/hotellerie",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/bien/:slug(.*(?:gite|camping).*)",
+      "destination": "https://fare360.pro/metiers/campings-gites",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/bien/:slug(.*(?:restaurant|snack|roulotte|pizzeria).*)",
+      "destination": "https://fare360.pro/metiers/restauration",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/bien/:slug(.*(?:bureau|coworking).*)",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/bien/:slug(.*(?:commerce|commercial|boutique|magasin|local-|locaux).*)",
+      "destination": "https://fare360.pro/metiers/commerces",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/bien/:slug(.*(?:hangar|dock|entrepot|atelier|industriel).*)",
+      "destination": "https://fare360.pro/metiers/bureaux",
+      "permanent": true
+    },
+    {
       "source": "/actualites/vendre-indivision-tahiti",
       "destination": "https://fare360.pro/metiers/proprietaires",
       "permanent": true
@@ -172,11 +257,6 @@
       "permanent": true
     },
     {
-      "source": "/immeubles",
-      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
-      "permanent": true
-    },
-    {
       "source": "/achat-en-programme-neuf-tahiti-et-en-polynesie",
       "destination": "https://fare360.pro/metiers/promoteurs",
       "permanent": true
@@ -313,11 +393,6 @@
     },
     {
       "source": "/type-bien/terrains",
-      "destination": "https://fare360.pro/explorer/immobilier/tahiti",
-      "permanent": true
-    },
-    {
-      "source": "/type-bien/immeubles",
       "destination": "https://fare360.pro/explorer/immobilier/tahiti",
       "permanent": true
     },
@@ -647,18 +722,8 @@
       "permanent": true
     },
     {
-      "source": "/comment-ceder-des-parts-de-sarl",
-      "destination": "https://fare360.pro/metiers/proprietaires",
-      "permanent": true
-    },
-    {
       "source": "/comment-est-calcule-limpot-sur-la-plus-value-immobiliere",
       "destination": "https://fare360.pro/metiers/proprietaires",
-      "permanent": true
-    },
-    {
-      "source": "/tout-savoir-sur-le-bail-commercial",
-      "destination": "https://fare360.pro/metiers/bureaux",
       "permanent": true
     },
     {
